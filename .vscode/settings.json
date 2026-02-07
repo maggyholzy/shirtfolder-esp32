@@ -1,0 +1,21 @@
+{
+    "C_Cpp.intelliSenseEngine": "default",
+    "idf.espIdfPathWin": "C:\\Users\\mitch\\esp\\v5.4\\esp-idf",
+    "idf.pythonInstallPath": "C:\\Users\\mitch\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+    "idf.openOcdConfigs": [
+        "board/esp32-wrover-kit-3.3v.cfg"
+    ],
+    "idf.toolsPathWin": "C:\\Users\\mitch\\.espressif",
+    "idf.customExtraVars": {
+        "OPENOCD_SCRIPTS": "C:\\Users\\mitch\\.espressif\\tools\\openocd-esp32\\v0.12.0-esp32-20240318/openocd-esp32/share/openocd/scripts",
+        "IDF_CCACHE_ENABLE": "1",
+        "ESP_ROM_ELF_DIR": "C:\\Users\\mitch\\.espressif\\tools\\esp-rom-elfs\\20240305/",
+        "IDF_TARGET": "esp32"
+    },
+    "idf.portWin": "COM4",
+    "files.associations": {
+        "esp_mac.h": "c"
+    },
+    "idf.flashType": "UART",
+    "idf.currentSetup": "C:\\Users\\mitch\\esp\\v5.4\\esp-idf"
+}
